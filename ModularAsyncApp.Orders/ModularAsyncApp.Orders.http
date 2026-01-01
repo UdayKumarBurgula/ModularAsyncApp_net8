@@ -1,0 +1,6 @@
+@ModularAsyncApp.Orders_HostAddress = http://localhost:5066
+
+GET {{ModularAsyncApp.Orders_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

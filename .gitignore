@@ -1,0 +1,12 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/ModularAsyncApp.Billing/bin/Debug/net8.0
+/ModularAsyncApp.Billing/obj
+/ModularAsyncApp.Orders/bin/Debug/net8.0
+/ModularAsyncApp.Orders/obj
+/ModularAsyncApp.Contracts/bin/Debug/net8.0
+/ModularAsyncApp.Contracts/obj
+/ModularAsyncApp.Orders/Properties/launchSettings.json
